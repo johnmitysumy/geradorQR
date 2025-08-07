@@ -19,8 +19,9 @@ Este projeto é um **gerador de QR Code** feito em PHP com suporte a **formulár
 ## 📦 Instalação
 
 1. Clone este repositório ou baixe os arquivos:
-git clone https://github.com/seuusuario/gerador-qrcode-php.git
-cd gerador-qrcode-php
+git clone https://github.com/johnmitysumy/geradorQR.git
+
+cd geradorQR
 
 2. Instale as dependências com o Composer:
 
